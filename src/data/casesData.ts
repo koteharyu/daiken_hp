@@ -55,6 +55,12 @@ export const cases: CaseData[] = [
     beforeSrc: '/case8-before.jpg',
     afterSrc: '/case8-after.jpg',
     category: 'interior'
+  },
+  {
+    title: 'トイレリフォーム',
+    beforeSrc: '/case9-before.jpg',
+    afterSrc: '/case9-after.jpg',
+    category: 'bathroom'
   }
 ];
 
